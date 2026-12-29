@@ -65,7 +65,7 @@
     "path-key": "^4.0.0",
     "picocolors": "^1.1.1",
     "reserved-identifiers": "^1.0.0",
-    "semver": "7.7.1",
+    "semver": "7.8.6",
     "tinyexec": "^0.3.2",
     "tus-js-client": "^4.3.1",
     "warn-once": "^0.1.1",
